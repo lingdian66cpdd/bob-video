@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>双视频对比展示</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 8px;
+      background: #000;
+    }
+
+    .container {
+      display: flex;
+      gap: 8px;
+    }
+
+    .video-box {
+      flex: 1;
+    }
+
+    video {
+      width: 100%;
+      height: auto;
+      background: #000;
+    }
+
+    /* 手机 / 窄屏：上下排列 */
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="video-box">
+      <video
+        controls
+        playsinline
+        webkit-playsinline
+        preload="metadata"
+      >
+        <source src="https://watch.wave.video/wwxmRjGcM054XgUV.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="video-box">
+      <video
+        controls
+        playsinline
+        webkit-playsinline
+        preload="metadata"
+      >
+        <source src="https://watch.wave.video/SgveoXWKVOEUV78G.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+
+</body>
+</html>
